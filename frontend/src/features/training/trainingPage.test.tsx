@@ -36,6 +36,7 @@ describe("Training (Entrenamiento) UI (#7)", () => {
     // Generate draft with Coach
     await user.click(screen.getByRole("button", { name: /generar borrador con coach/i }));
     expect(await screen.findByText(/Borrador Coach Hipertrofia/i)).toBeInTheDocument();
+    expect(screen.getByText("Borrador de Mesociclo generado con éxito.")).toBeInTheDocument();
 
     // Edit draft name manually
     const editButtons = screen.getAllByRole("button", { name: /^editar$/i });

@@ -69,7 +69,7 @@ export function useMesocycleEditorState({
         return;
       }
       setCoachFocus("");
-      setFeedbackMsg(res.data.coach_rationale_es || "Borrador de Mesociclo generado.");
+      setFeedbackMsg("Borrador de Mesociclo generado con éxito.");
       await loadAll();
     } finally {
       setDraftingWithCoach(false);
